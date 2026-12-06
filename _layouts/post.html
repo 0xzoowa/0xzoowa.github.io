@@ -1,14 +1,15 @@
 ---
 layout: default
 ---
-<article class="entry">
-  <a class="back-link" href="{{ '/' | relative_url }}#journal">← back to the notebook</a>
+<article class="entry" id="top">
+  <a class="back-link" href="{{ '/' | relative_url }}#journal">← back to the open tabs</a>
   <header class="entry-header">
-    <p class="eyebrow">{{ page.date | date: "%A, %d %B %Y" }}{% if page.category %} · {{ page.category }}{% endif %}</p>
+    <div class="entry-meta"><span>FIELD NOTE / {{ page.date | date: "%y.%m.%d" }}</span><span>{{ page.category | default: "miscellaneous" }}</span></div>
+    <p class="entry-kicker">A THOUGHT THAT MADE IT OUT OF MY HEAD</p>
     <h1>{{ page.title }}</h1>
     {% if page.subtitle %}<p class="entry-subtitle">{{ page.subtitle }}</p>{% endif %}
-    <div class="entry-rule"><span>✳</span><span>✳</span><span>✳</span></div>
+    <div class="entry-ornament"><span>✳</span><span>✳</span><span>✳</span><small>ENDLESS CURIOSITY CLUB</small></div>
   </header>
   <div class="entry-content">{{ content }}</div>
-  <div class="entry-end"><span>— end of this thought —</span><a href="{{ '/' | relative_url }}#journal">read another ↗</a></div>
+  <div class="entry-end"><span>— END OF THIS PARTICULAR RABBIT HOLE —</span><a href="{{ '/' | relative_url }}#journal">find another ↗</a></div>
 </article>

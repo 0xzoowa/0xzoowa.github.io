@@ -1,6 +1,6 @@
-title: "little thoughts, big rabbit holes"
-description: "A personal journal by Omozuwa. Notes, questions, experiments and things worth thinking through."
-url: "0xzoowa/0xzoowa.github.io"
+title: "Omozuwa's open tabs"
+description: "A personal corner of the internet for notes, questions, experiments and little rabbit holes."
+url: "https://0xzoowa.github.io"
 baseurl: ""
 markdown: kramdown
 permalink: /journal/:year/:month/:day/:title/
@@ -14,5 +14,6 @@ exclude:
   - LICENSE
   - vendor
   - .github
+  - .git
 sass:
   style: compressed
