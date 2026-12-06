@@ -5,50 +5,40 @@ title: Home
 
 <section class="hero" id="top">
   <div class="hero-copy">
-    <p class="eyebrow"><span class="live-dot"></span> personal website / public brain dump / est. 2026</p>
-    <h1>hello.<br>i'm <span class="name-mark">omozuwa<span class="name-star">✳</span></span></h1>
+    <p class="eyebrow">personal website · currently under construction (mentally)</p>
+    <h1>hello.<br>i'm <span class="name-mark">omozuwa.</span></h1>
     <p class="hero-lede">software engineer by trade. curious creature by default. i take things apart, follow strange questions, connect unrelated dots and occasionally write some of it down.</p>
-    <div class="hero-actions"><a class="scribble-link" href="#journal">↓ explore the brain archive</a><span class="tiny-note">no particular order. no final answers.</span></div>
+    <div class="hero-actions"><a class="scribble-link" href="#journal">come look around ↓</a><span class="tiny-note">no particular order. no final answers.</span></div>
   </div>
-  <div class="hero-art" aria-label="A playful illustration of a curious mind at work">
-    <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-    <div class="planet planet-blue">?</div><div class="planet planet-orange">!</div>
-    <div class="planet planet-lime">{ }</div>
-    <div class="orbit-core"><span>IDEAS<br>IN<br>ORBIT</span><b>✳</b></div>
-    <span class="art-label label-a">// thinking...</span><span class="art-label label-b">probably overthinking</span>
-    <span class="art-spark spark-a">✳</span><span class="art-spark spark-b">✷</span>
+  <div class="hero-art" aria-label="A little cartoon character representing a curious mind">
+    <span class="float-star one">✳</span><span class="float-star two">✦</span>
+    <div class="character"><div class="character-face"><span class="eye"></span><span class="eye"></span></div><span class="cheek left"></span><span class="cheek right"></span><span class="smile"></span></div>
+    <span class="character-caption">thinking... probably</span>
   </div>
-  <div class="hero-footnote"><span>FIG. 001</span><span>A WORK IN PROGRESS, LIKE EVERYTHING ELSE</span><span>SCROLL TO WANDER ↓</span></div>
 </section>
-
-<div class="ticker" aria-label="Topics"><div class="ticker-track"><span>systems</span><b>✳</b><span>curiosity</span><b>✳</b><span>experiments</span><b>✳</b><span>business</span><b>✳</b><span>little obsessions</span><b>✳</b><span>systems</span><b>✳</b><span>curiosity</span><b>✳</b><span>experiments</span><b>✳</b><span>business</span><b>✳</b><span>little obsessions</span><b>✳</b></div></div>
-
 <section class="about-grid" id="about">
-  <div class="about-heading"><p class="eyebrow">A QUICK FIELD GUIDE</p><h2>what's<br>going on<br><em>in here?</em></h2><span class="margin-doodle">↘</span></div>
-  <div class="about-body"><p class="about-big">This is not a thought leadership platform. It's a place to think in public, leave breadcrumbs and keep track of the rabbit holes.</p><p>Some entries might be about software, systems and how things work under the hood. Others might be about technology, ideas, people, experiments or something that caught my attention at an inconvenient hour.</p><p class="hand-note">Basically: an external hard drive for curiosity.</p></div>
-  <aside class="side-note"><span class="tape"></span><p class="note-label">CURRENT OPERATING MODE</p><p class="note-big">curious<br>but easily<br>distracted.</p><div class="note-stamp">100%<br>HUMAN<br>THOUGHTS</div></aside>
+  <div class="about-heading"><p class="eyebrow">so, what's this?</p><h2>a home for<br><em>loose thoughts.</em></h2></div>
+  <div class="about-body"><p class="about-big">Not a thought leadership platform. Just a place to think out loud, leave breadcrumbs and keep track of the rabbit holes.</p><p>Some entries might be about software, systems and how things work under the hood. Others might be about technology, ideas, people, experiments or something that caught my attention at an inconvenient hour.</p><p class="hand-note">an external hard drive for curiosity.</p></div>
 </section>
-
 <section class="journal-section" id="journal">
-  <div class="journal-top"><div><p class="eyebrow">THE RUNNING LOG / 001—∞</p><h2>open <span>tabs.</span></h2></div><div class="journal-aside">a collection of thoughts<br>that escaped the drafts folder <span>↙</span></div></div>
+  <div class="journal-top"><div><p class="eyebrow">the running log / 001—∞</p><h2>open <span>tabs.</span></h2></div><div class="journal-aside">thoughts that escaped<br>the drafts folder :)</div></div>
   {% assign posts = site.posts %}
   {% if posts.size > 0 %}
   <div class="post-grid">
     {% for post in posts %}
-    <article class="post-card {% cycle 'card-tilt-left', 'card-tilt-right', 'card-tilt-none' %}">
+    <article class="post-card">
       <div class="card-topline"><span class="card-index">NOTE Nº {{ forloop.index | prepend: '00' | slice: -3, 3 }}</span><span class="card-date">{{ post.date | date: "%d · %b · %Y" }}</span></div>
       <div class="card-symbol" aria-hidden="true">{% cycle '↗', '✳', '⌘', '◉' %}</div>
       <p class="card-category">{{ post.category | default: "miscellaneous" }}</p>
       <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
       {% if post.subtitle %}<p class="card-subtitle">{{ post.subtitle }}</p>{% endif %}
-      <div class="card-bottom"><a href="{{ post.url | relative_url }}">read the thought <span>↗</span></a><span class="card-doodle">✳</span></div>
+      <div class="card-bottom"><a href="{{ post.url | relative_url }}">read the thought <span>↗</span></a><span class="card-doodle">✿</span></div>
     </article>
     {% endfor %}
   </div>
   {% else %}
-  <div class="empty-state"><span class="empty-face">ಠ‿ಠ</span><div><p>well, this is awkward.</p><span>the archive is empty. the brain isn't, presumably.</span></div></div>
+  <div class="empty-state"><span class="empty-face">ಠᴗಠ</span><div><p>well, this is awkward.</p><span>the archive is empty. the brain isn't, presumably.</span></div></div>
   {% endif %}
-  <p class="archive-foot">MORE THOUGHTS WILL APPEAR HERE WHEN THEY'RE READY. NO RUSH.</p>
+  <p class="archive-foot">more thoughts will appear when they're ready. no rush.</p>
 </section>
-
-<section class="closing-zone"><div class="closing-sticker">STAY<br>CURIOUS <span>✳</span></div><p class="closing-kicker">A REMINDER TO MYSELF</p><h2>follow the<br>interesting <em>thing.</em></h2><p>play. poke around. break the mental model. build a better one.</p><span class="closing-arrow">↗</span></section>
+<section class="closing-zone"><div class="closing-sticker">STAY<br>CURIOUS <span>✳</span></div><p class="closing-kicker">A REMINDER TO MYSELF</p><h2>follow the<br>interesting <em>thing.</em></h2><p>play. poke around. break the mental model. build a better one.</p></section>
