@@ -1,0 +1,18 @@
+title: "little thoughts, big rabbit holes"
+description: "A personal journal by Omozuwa. Notes, questions, experiments and things worth thinking through."
+url: "0xzoowa/0xzoowa.github.io"
+baseurl: ""
+markdown: kramdown
+permalink: /journal/:year/:month/:day/:title/
+timezone: Africa/Lagos
+future: false
+plugins: []
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+  - vendor
+  - .github
+sass:
+  style: compressed
