@@ -12,7 +12,7 @@ That era gave rise to e-commerce, modern fintech, food technology and several ot
 
 But the landscape has changed.
 
-Today, the question is increasingly less about *how to build* and more about *what to build*. Access to technology, development tools, infrastructure and technical knowledge has become considerably easier. The barrier to entry is no longer exclusively technical. It is increasingly becoming more about business acumen and the ability to recognise opportunities, sometimes seemingly inconspicuous ones, that are waiting to be understood and captured by a discerning eye.
+Today, the question is increasingly less about _how to build_ and more about _what to build_. Access to technology, development tools, infrastructure and technical knowledge has become considerably easier. The barrier to entry is no longer exclusively technical. It is increasingly becoming more about business acumen and the ability to recognise opportunities, sometimes seemingly inconspicuous ones, that are waiting to be understood and captured by a discerning eye.
 
 Engineers must contend with this reality. Technical proficiency remains an advantage, but that advantage lies in the ability to orchestrate available tools and technologies and, where necessary, draw on the technical and creative know-how to improvise from first principles.
 
