@@ -11,8 +11,7 @@ title: Home
     <div class="hero-actions"><a class="scribble-link" href="#journal">come look around ↓</a><span class="tiny-note">no particular order. no final answers.</span></div>
   </div>
   <div class="hero-art" aria-label="A little cartoon character representing a curious mind">
-    <span class="float-star one">✳</span><span class="float-star two">✦</span>
-    <div class="character"><div class="character-face"><span class="eye"></span><span class="eye"></span></div><span class="cheek left"></span><span class="cheek right"></span><span class="smile"></span></div>
+    <div class="character"><div class="character-face"><span class="eye"></span><span class="eye"></span></div><span class="smile"></span></div>
     <span class="character-caption">thinking... probably</span>
   </div>
 </section>
@@ -28,11 +27,10 @@ title: Home
     {% for post in posts %}
     <article class="post-card">
       <div class="card-topline"><span class="card-index">NOTE Nº {{ forloop.index | prepend: '00' | slice: -3, 3 }}</span><span class="card-date">{{ post.date | date: "%d · %b · %Y" }}</span></div>
-      <div class="card-symbol" aria-hidden="true">{% cycle '↗', '✳', '⌘', '◉' %}</div>
       <p class="card-category">{{ post.category | default: "miscellaneous" }}</p>
       <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
       {% if post.subtitle %}<p class="card-subtitle">{{ post.subtitle }}</p>{% endif %}
-      <div class="card-bottom"><a href="{{ post.url | relative_url }}">read the thought <span>↗</span></a><span class="card-doodle">✿</span></div>
+      <div class="card-bottom"><a href="{{ post.url | relative_url }}">read the thought <span>↗</span></a></div>
     </article>
     {% endfor %}
   </div>
@@ -41,4 +39,4 @@ title: Home
   {% endif %}
   <p class="archive-foot">more thoughts will appear when they're ready. no rush.</p>
 </section>
-<section class="closing-zone"><div class="closing-sticker">STAY<br>CURIOUS <span>✳</span></div><p class="closing-kicker">A REMINDER TO MYSELF</p><h2>follow the<br>interesting <em>thing.</em></h2><p>play. poke around. break the mental model. build a better one.</p></section>
+<section class="closing-zone"><p class="closing-kicker">A REMINDER TO MYSELF</p><h2>follow the<br>interesting <em>thing.</em></h2><p>play. poke around. break the mental model. build a better one.</p></section>
