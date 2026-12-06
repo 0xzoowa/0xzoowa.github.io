@@ -2,7 +2,7 @@
 layout: post
 title: "insight is the leverage"
 subtitle: "experimentation as a way of learning what is worth pursuing."
-date: 2026-12-06 09:30:00 +0100
+date: 2026-12-04 09:30:00 +0100
 category: experiments
 ---
 
