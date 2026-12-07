@@ -2,7 +2,7 @@
 layout: post
 title: "what will you build?"
 subtitle: "the question is shifting from how to build to what deserves to exist."
-date: 2026-12-05 09:00:00 +0100
+date: 2026-12-06 09:00:00 +0100
 category: technology & business
 ---
 
