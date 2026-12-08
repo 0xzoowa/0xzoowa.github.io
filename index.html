@@ -5,38 +5,98 @@ title: Home
 
 <section class="hero" id="top">
   <div class="hero-copy">
-    <p class="eyebrow">personal website · currently under construction (mentally)</p>
-    <h1>hello.<br>i'm <span class="name-mark">omozuwa.</span></h1>
-    <p class="hero-lede">software engineer by trade. curious creature by default. i take things apart, follow strange questions, connect unrelated dots and occasionally write some of it down.</p>
-    <div class="hero-actions"><a class="scribble-link" href="#journal">come look around ↓</a><span class="tiny-note">no particular order. no final answers.</span></div>
+    <!-- <p class="eyebrow">
+      personal website · currently under construction (mentally)
+    </p> -->
+    <h1>hello.<br />i'm <span class="name-mark">omozuwa.</span></h1>
+    <p class="hero-lede">
+      software engineer by trade. curious creature by default. i take things
+      apart, follow strange questions, connect unrelated dots and occasionally
+      write some of it down.
+    </p>
+    <div class="hero-actions">
+      <a class="scribble-link" href="#journal">come look around ↓</a
+      ><span class="tiny-note">no particular order. no final answers.</span>
+    </div>
   </div>
-  <div class="hero-art" aria-label="A little cartoon character representing a curious mind">
-    <div class="character"><div class="character-face"><span class="eye"></span><span class="eye"></span></div><span class="smile"></span></div>
+  <div
+    class="hero-art"
+    aria-label="A little cartoon character representing a curious mind"
+  >
+    <div class="character">
+      <div class="character-face">
+        <span class="eye"></span><span class="eye"></span>
+      </div>
+      <span class="smile"></span>
+    </div>
     <span class="character-caption">thinking... probably</span>
   </div>
 </section>
 <section class="about-grid" id="about">
-  <div class="about-heading"><p class="eyebrow">so, what's this?</p><h2>a home for<br><em>loose thoughts.</em></h2></div>
-  <div class="about-body"><p class="about-big">Not a thought leadership platform. Just a place to think out loud, leave breadcrumbs and keep track of the rabbit holes.</p><p>Some entries might be about software, systems and how things work under the hood. Others might be about technology, ideas, people, experiments or something that caught my attention at an inconvenient hour.</p><p class="hand-note">an external hard drive for curiosity.</p></div>
+  <div class="about-heading">
+    <p class="eyebrow">so, what's this?</p>
+    <h2>a home for<br /><em>loose thoughts.</em></h2>
+  </div>
+  <div class="about-body">
+    <p class="about-big">
+      Not a thought leadership platform. Just a place to think out loud, leave
+      breadcrumbs and keep track of the rabbit holes.
+    </p>
+    <p>
+      Some entries might be about software, systems and how things work under
+      the hood. Others might be about technology, ideas, people, experiments or
+      something that caught my attention at an inconvenient hour.
+    </p>
+    <p class="hand-note">an external hard drive for curiosity.</p>
+  </div>
 </section>
 <section class="journal-section" id="journal">
-  <div class="journal-top"><div><p class="eyebrow">the running log / 001—∞</p><h2>open <span>tabs.</span></h2></div><div class="journal-aside">thoughts that escaped<br>the drafts folder :)</div></div>
-  {% assign posts = site.posts %}
-  {% if posts.size > 0 %}
+  <div class="journal-top">
+    <div>
+      <p class="eyebrow">the running log / 001— infinity</p>
+      <h2>open <span>tabs.</span></h2>
+    </div>
+    <!-- <div class="journal-aside">
+      thoughts that escaped<br />the drafts folder :)
+    </div> -->
+  </div>
+  {% assign posts = site.posts %} {% if posts.size > 0 %}
   <div class="post-grid">
     {% for post in posts %}
     <article class="post-card">
-      <div class="card-topline"><span class="card-index">NOTE Nº {{ forloop.index | prepend: '00' | slice: -3, 3 }}</span><span class="card-date">{{ post.date | date: "%d · %b · %Y" }}</span></div>
-      <p class="card-category">{{ post.category | default: "miscellaneous" }}</p>
+      <div class="card-topline">
+        <span class="card-index"
+          >NOTE Nº {{ forloop.index | prepend: '00' | slice: -3, 3 }}</span
+        ><span class="card-date">{{ post.date | date: "%d · %b · %Y" }}</span>
+      </div>
+      <p class="card-category">
+        {{ post.category | default: "miscellaneous" }}
+      </p>
       <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-      {% if post.subtitle %}<p class="card-subtitle">{{ post.subtitle }}</p>{% endif %}
-      <div class="card-bottom"><a href="{{ post.url | relative_url }}">read the thought <span>↗</span></a></div>
+      {% if post.subtitle %}
+      <p class="card-subtitle">{{ post.subtitle }}</p>
+      {% endif %}
+      <div class="card-bottom">
+        <a href="{{ post.url | relative_url }}"
+          >read the thought <span>↗</span></a
+        >
+      </div>
     </article>
     {% endfor %}
   </div>
   {% else %}
-  <div class="empty-state"><span class="empty-face">ಠᴗಠ</span><div><p>well, this is awkward.</p><span>the archive is empty. the brain isn't, presumably.</span></div></div>
+  <div class="empty-state">
+    <span class="empty-face">ಠᴗಠ</span>
+    <div>
+      <p>well, this is awkward.</p>
+      <span>the archive is empty. the brain isn't, presumably.</span>
+    </div>
+  </div>
   {% endif %}
-  <p class="archive-foot">more thoughts will appear when they're ready. no rush.</p>
+  <!-- <p class="archive-foot">more thoughts will appear when they're ready. no rush.</p> -->
 </section>
-<section class="closing-zone"><p class="closing-kicker">A REMINDER TO MYSELF</p><h2>follow the<br>interesting <em>thing.</em></h2><p>play. poke around. break the mental model. build a better one.</p></section>
+<section class="closing-zone">
+  <p class="closing-kicker">A REMINDER TO MYSELF</p>
+  <h2>follow the<br />interesting <em>thing.</em></h2>
+  <p>play. poke around. break the mental model. build a better one.</p>
+</section>
