@@ -2,14 +2,8 @@
 layout: post
 title: "building my own home lab"
 subtitle: "a year dedicated to building, experimenting, learning systems, and seeing where the rabbit hole leads."
-date: 2026-12-08 09:00:00 +0100
-category: play
-tags:
-  - homelab
-  - systems
-  - self-hosting
-  - experimentation
-description: "my 2027 project: building a functional home lab from the ground up, learning through experimentation, and gradually expanding it."
+date: 2026-12-08 15:18:00 +0100
+category: experiments
 ---
 
 # 2027: building my own home lab
@@ -28,4 +22,4 @@ nothing too fancy to start with. just a functional home lab with a solid foundat
 
 here's to a year of building, breaking things, figuring them out, and hopefully making some good money along the way.
 
-cheers to the new year!
+cheers to the new year!🎉
